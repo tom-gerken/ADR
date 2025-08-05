@@ -1,6 +1,6 @@
 # Architecture Decision Records (ADRs)
 
-This directory contains Architecture Decision Records (ADRs) - the **authoritative source** for understanding architectural decisions in the CRE Research project. ADRs capture both technical choices and their reasoning, providing structured, decision-focused documentation.
+This directory contains Architecture Decision Records (ADRs) - the **authoritative source** for understanding architectural decisions in your project. ADRs capture both technical choices and their reasoning, providing structured, decision-focused documentation.
 
 ## ADR Template
 
